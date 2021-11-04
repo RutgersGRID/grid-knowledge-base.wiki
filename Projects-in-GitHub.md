@@ -1,7 +1,155 @@
 # List of GRID projects in GitHub
 
-- [ ] one
-- [ ] two
-- [x] three
-- [ ] four
-- [x] Completed task title
+## Table of Contents
+
+- [List of GRID projects in GitHub](#list-of-grid-projects-in-github)
+  - [Table of Contents](#table-of-contents)
+    - [FreshTherapyOffice](#freshtherapyoffice)
+      - [Assets include many 3D objects - can they be reused?](#assets-include-many-3d-objects---can-they-be-reused)
+    - [worldrunner](#worldrunner)
+    - [LivingstonCampus](#livingstoncampus)
+    - [Socket.io-v1.x-Library](#socketio-v1x-library)
+    - [WorldManager](#worldmanager)
+    - [emg-ncv](#emg-ncv)
+    - [therapyoffice](#therapyoffice)
+    - [GoogleCardboardV2](#googlecardboardv2)
+    - [CarSimulator](#carsimulator)
+    - [ECE-Capstone-inSecurity](#ece-capstone-insecurity)
+    - [mgm-simiangrid](#mgm-simiangrid)
+    - [cardboardviewer](#cardboardviewer)
+    - [vwtalk](#vwtalk)
+    - [opensim](#opensim)
+    - [InSecurity](#insecurity)
+    - [oarconverter - (OpenSim OAR file converter)](#oarconverter---opensim-oar-file-converter)
+    - [negotiation-project](#negotiation-project)
+    - [Rutgers-Unity3D-World](#rutgers-unity3d-world)
+    - [Rutgers-Unity3D-Start-Kit](#rutgers-unity3d-start-kit)
+
+
+
+
+
+### [FreshTherapyOffice](https://github.com/RutgersGRID/FreshTherapyOffice)
+
+About: Deeply modified and updated. Only the Therapy Project is in here.
+
+#### [Assets](https://github.com/RutgersGRID/FreshTherapyOffice/tree/master/Assets) include many 3D objects - can they be reused?
+
+Last update, December 20, 2016.
+
+### [worldrunner](https://github.com/RutgersGRID/worldrunner)
+
+About: Locally run remote WorldManager Worlds
+
+Last update, December 8, 2016.
+
+### [LivingstonCampus](https://github.com/RutgersGRID/LivingstonCampus)
+
+About: Reference Project for Livingston Campus
+
+Based on screenshots, appears to be a newer version of 2012's [negotiation-project](#negotiation-project), now in Unity 5.
+
+
+Last update, October 12, 2016.
+
+### [Socket.io-v1.x-Library](https://github.com/RutgersGRID/Socket.io-v1.x-Library)
+
+About: Socket.io Library for Arduino
+
+
+Last update, August 8, 2016.
+
+### [WorldManager](https://github.com/RutgersGRID/WorldManager)
+
+About: Managing Multiple Immersive Learning Space - https://onlinelearning.rutgers.edu/grid
+
+Readme: World Manager is an Open Source world management tool for Unity3D virtual spaces.
+
+Last update, August 4, 2016.
+
+### [emg-ncv](https://github.com/RutgersGRID/emg-ncv)
+
+About: Nerve examination simulation
+
+Last update, July 5, 2016.
+### [therapyoffice](https://github.com/RutgersGRID/therapyoffice)
+
+About: Unity Multiplayer World for Therapy Office Role Play
+
+Last update, Jun 8, 2016.
+### [GoogleCardboardV2](https://github.com/RutgersGRID/GoogleCardboardV2)
+
+About: Rutgers COHLIT cardboard version - http://rutgersmakerspace.github.io/GoogleCardboardV2
+
+Last update, Jan 20, 2016.
+### [CarSimulator](https://github.com/RutgersGRID/CarSimulator)
+
+About: Simulation platform to test self driving car algorithms built in Unity3D
+
+Last update, Oct 12, 2105.
+### [ECE-Capstone-inSecurity](https://github.com/RutgersGRID/ECE-Capstone-inSecurity)
+
+![Screenshot](https://raw.githubusercontent.com/RutgersUniversityVirtualWorlds/ECE-Capstone-inSecurity/master/img/Screenshot.png)
+
+Last update, June 24, 2015.
+### [mgm-simiangrid](https://github.com/RutgersGRID/mgm-simiangrid)
+
+About: SimianGrid is a scalable, extensible, light-weight, open source persistence layer for MMOs and virtual worlds. This clone of simiangrid is updated infrequently to match MGM compatibility. https://code.google.com/archive/p/openmetaverse/
+
+Last update, Jan 28, 2015.
+
+
+### [cardboardviewer](https://github.com/RutgersGRID/cardboardviewer)
+About: Experiments based on Google Cardboard VR Viewer
+
+Last update, Oct 6, 2014.
+
+### [vwtalk](https://github.com/RutgersGRID/vwtalk)
+
+About: virtual world opentok chat sessions for rooms
+
+Last update, July 24, 2014.
+
+### [opensim](https://github.com/RutgersGRID/opensim)
+
+About: This is a github mirror of the opensim git repository (synced every 10 minutes). The cannonical master is on http://opensimulator.org/viewgit
+
+*Note that while it claims to update every 10 minutes, the last update was 2014, but the viewgit page shows Nov 2021 updates.*
+
+Last update, May 19, 2014.
+
+### [InSecurity](https://github.com/RutgersGRID/InSecurity)
+
+Last update, Mar 31, 2014.
+
+### [oarconverter - (OpenSim OAR file converter)](https://github.com/RutgersGRID/oarconverter)
+
+About: Convert Open Sim Archive (oar) files to OpenScad for hopefully 3d printing
+
+Tool for converting OpenSim OAR files to objects (STLs, OBJs, etc).
+
+Last update, May 23, 2013.
+
+### [negotiation-project](https://github.com/RutgersGRID/negotiation-project)
+
+Last update, Oct 5, 2012.
+
+No details on page - [screenshots](https://github.com/RutgersGRID/negotiation-project/tree/master/Negotiation%20Project/Screenshots) show it was using a model of the business school building on Livingston.
+
+### [Rutgers-Unity3D-World](https://github.com/RutgersGRID/Rutgers-Unity3D-World)
+
+Related to http://blog.virtualworld.rutgers.edu/ - page is unreachable.
+
+Last update, Aug 1, 2011.
+
+Readme: ```Rutgers University Virtual Worlds in Unity3D```
+
+### [Rutgers-Unity3D-Start-Kit](https://github.com/RutgersGRID/Rutgers-Unity3D-Start-Kit)
+
+Related to [Rutgers University Virtual Worlds Facebook page](https://www.facebook.com/ruvw3d)
+
+@rianders - do we own this?
+
+Last post, May 1, 2017, posted by Rutgers TLT.
+Last update, July 8, 2011.
+

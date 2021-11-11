@@ -24,8 +24,49 @@
     - [negotiation-project](#negotiation-project)
     - [Rutgers-Unity3D-World](#rutgers-unity3d-world)
     - [Rutgers-Unity3D-Start-Kit](#rutgers-unity3d-start-kit)
-
 ### []()
+
+About: 
+
+Last update: 
+### [mlnotebooks](https://github.com/RutgersGRID/mlnotebooks)
+
+About: ML Notebooks Created by and for GRID
+
+Last update: November 6, 2019
+### [mlemotionandlanguage](https://github.com/RutgersGRID/mlemotionandlanguage)
+
+About: Language Aquistion with Machine Learning and Emotion
+
+Last update: October 30, 2019
+### [Pixel8r](https://github.com/RutgersGRID/Pixel8r)
+
+About: Giant Controller + Interactive Software for demos!
+
+Last update: October 23, 2019
+### [rpi-opencv-buster](https://github.com/RutgersGRID/rpi-opencv-buster)
+
+About: Following the procedure at Pyimage search this is a docker that compiles the opencv source for rpi buster.
+
+Last update: October 22, 2019
+
+### [arbortrail](https://github.com/RutgersGRID/arbortrail)
+
+About: Based on graphics, appears to be maps of different trails on campus. 
+
+Last update: October 15, 2019
+### [arbortrailunity](https://github.com/RutgersGRID/arbortrailunity)
+
+About: Arbor Trail Unity Source Code
+
+Last update: August 24, 2019
+### [pixelwall](https://github.com/RutgersGRID/pixelwall)
+
+About: This project is an implementation of an LED wall controlled through the internet via the REST API. This repository holds the code required for setting up the physical microcontroller and LED strip in order to properly receive and display images from the server.
+
+Last update: May, 17,2019
+
+### [ansible-mozilla_hubs](https://github.com/RutgersGRID/ansible-mozilla_hubs)
 
 About: 
 

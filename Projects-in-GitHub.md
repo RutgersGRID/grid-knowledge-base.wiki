@@ -29,6 +29,42 @@
 About: 
 
 Last update: 
+### [Grants](https://github.com/RutgersGRID/Grants)
+
+About: Work done in pursuit of various grants
+
+Last update: January 9, 2020
+
+### [GRID-Presentations-and-Events](https://github.com/RutgersGRID/GRID-Presentations-and-Events)
+
+About: Repo for all of GRID presentation projects
+
+Last update: January 9, 2020
+
+### [Conference-Games](https://github.com/RutgersGRID/Conference-Games)
+
+About: A list of conference games powered by GRID
+
+Last update: January 9, 2020
+
+### [ml4inclusionandaccessilbity](https://github.com/RutgersGRID/ml4inclusionandaccessilbity)
+
+About: Machine Learning for Inclusion and Accessibility
+
+Last update: December 19, 2019
+
+### [k8s-maintenance](https://github.com/RutgersGRID/k8s-maintenance)
+
+About: 
+
+Last update: 
+
+### [hubs-cloud](https://github.com/orgs/RutgersGRID/repositories?page=4)
+
+About: Resources for self hosted Hubs Cloud instances. This repo contains docs for the (alpha) Hubs Cloud tooling, which allows you to run your own hub on AWS (and soon other cloud providers.) This alpha version is available for use for non-commercial purposes.
+
+Last update: November 22, 2019
+
 ### [mlnotebooks](https://github.com/RutgersGRID/mlnotebooks)
 
 About: ML Notebooks Created by and for GRID

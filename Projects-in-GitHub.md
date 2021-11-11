@@ -29,6 +29,61 @@
 About: 
 
 Last update: 
+
+### [docker-opensim-simple](https://github.com/RutgersGRID/docker-opensim-simple)
+
+About: It is based on official mono docker image.
+
+Last update: April 10, 2020
+
+### [dreams-ps4](https://github.com/RutgersGRID/dreams-ps4)
+
+About: This is information, R&D and the area for all dreams information/projects.
+
+Last update: March 12, 2020
+
+### [Julia-Ritters-Collab](https://github.com/RutgersGRID/Julia-Ritters-Collab)
+
+About: This is the repository for all the Julia Ritters and GRID collab projects. Each New project with her will have their own project boards in this main project section. 
+
+Last update: March 12, 2020
+
+### [RUonline2020](https://github.com/RutgersGRID/RUonline2020)
+
+About: This is the github for RU online con 2020. This will include the game stuff that is needed plus getting ready for the conference with presentations, promotional items, dates and random tasks needed to be done.
+
+Last update: March 4, 2020
+
+### [ml-camile](https://github.com/RutgersGRID/ml-camile)
+
+About: 
+
+Last update: February 25, 2020 
+
+### [drupalsite](https://github.com/RutgersGRID/drupalsite)
+
+About: 
+
+Last update: February 5, 2020
+
+### [eSports](https://github.com/RutgersGRID/eSports)
+
+About: GRID working with eSports
+
+Last update: January 9, 2020 
+
+### [iCorps](https://github.com/RutgersGRID/iCorps)
+
+About: The Rutgers I-Corps Site Program is an immersive experiential learning opportunity to focus your team's efforts on better understanding the market potential for your technology or innovation. The program is based on Steve Blank's Lean Startup Method and the Business Model Canvas, requiring you to "Get Out of the Building" to do Customer Discovery Interviews to understand the value your technology offers in the real world. Every team that goes through I-Corps gets something different whether it's new thinking, new skills, new people, or new opportunities.
+
+Last update: January 9, 2020 
+
+### [Capstones](https://github.com/RutgersGRID/Capstones)
+
+About: Various work GRID does with Capstones
+
+Last update: January 9, 2020 
+
 ### [Grants](https://github.com/RutgersGRID/Grants)
 
 About: Work done in pursuit of various grants
@@ -57,7 +112,7 @@ Last update: December 19, 2019
 
 About: 
 
-Last update: 
+Last update: December 10, 2019
 
 ### [hubs-cloud](https://github.com/orgs/RutgersGRID/repositories?page=4)
 
@@ -75,11 +130,13 @@ Last update: November 6, 2019
 About: Language Aquistion with Machine Learning and Emotion
 
 Last update: October 30, 2019
+
 ### [Pixel8r](https://github.com/RutgersGRID/Pixel8r)
 
 About: Giant Controller + Interactive Software for demos!
 
 Last update: October 23, 2019
+
 ### [rpi-opencv-buster](https://github.com/RutgersGRID/rpi-opencv-buster)
 
 About: Following the procedure at Pyimage search this is a docker that compiles the opencv source for rpi buster.
@@ -96,6 +153,7 @@ Last update: October 15, 2019
 About: Arbor Trail Unity Source Code
 
 Last update: August 24, 2019
+
 ### [pixelwall](https://github.com/RutgersGRID/pixelwall)
 
 About: This project is an implementation of an LED wall controlled through the internet via the REST API. This repository holds the code required for setting up the physical microcontroller and LED strip in order to properly receive and display images from the server.
@@ -106,7 +164,7 @@ Last update: May, 17,2019
 
 About: 
 
-Last update: 
+Last update: April 25, 2019
 
 ### [RasPIoT](https://github.com/RutgersGRID/RasPIoT)
 
@@ -131,7 +189,6 @@ Last update: March 06, 2018
 About: Introduction to the interactive pixel project. Multiplayer wall of pixels.
 
 Last update: December 20, 2017
-
 
 ### [ruarconferencegame](https://github.com/RutgersGRID/ruarconferencegame)
 

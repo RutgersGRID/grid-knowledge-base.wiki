@@ -24,11 +24,124 @@
     - [negotiation-project](#negotiation-project)
     - [Rutgers-Unity3D-World](#rutgers-unity3d-world)
     - [Rutgers-Unity3D-Start-Kit](#rutgers-unity3d-start-kit)
-### []()
+
+### [virtualLabs](https://github.com/RutgersGRID/virtualLabs)
+
+About: Services: Services may include any or all the following (and possibly more):
+
+advising on best practices for media for remote learning and simulated experiments
+advising on best practices for instructional design for remote learning and simulated experiments
+advising on best tools for game or simulation creation
+documentation for all of the above
+creation of custom tools to allow clients to create their own games or simulations
+creation of custom game or simulation
+
+Last update: August 21, 2020
+
+### [CookOrientationandCommunity](https://github.com/RutgersGRID/CookOrientationandCommunity)
+
+About: A project to create a Cook campus/SEBS Community page/content with Michael Green
+
+Last update: July 6, 2020
+
+### [k8s-hubs](https://github.com/RutgersGRID/k8s-hubs)
+
+About: Rutgers Virtual Worlds (RVW)
+
+Last update: July 6, 2020
+
+### [RUOnlineCon](https://github.com/RutgersGRID/RUOnlineCon)
 
 About: 
 
-Last update: 
+Last update: June 16, 2020
+
+### [autonomous-car-workshop](https://github.com/RutgersGRID/autonomous-car-workshop)
+
+About: Autonomous Car Workshop
+Based on the Foocars and Donkey Car project a 6 session autonomous car online workshop.
+
+Last update: June 15, 2020
+
+### [New-Brunswick-Virtual-Student-Orientation](https://github.com/RutgersGRID/New-Brunswick-Virtual-Student-Orientation)
+
+About: A project to make student orientation for Rutgers-New Brunswick virtual. This project will at least partially be in Virtual Worlds and is also related with the Library Orientation project.
+
+Last update: June 8, 2020
+
+### [The New Canny Valley](https://github.com/RutgersGRID/TheNewCannyValley)
+
+About: How AI has helped skip the uncanny valluer and fool humans into thinking things are real.
+
+Last update: May 28, 2020
+
+### [minecraftworlds](https://github.com/RutgersGRID/minecraftworlds)
+
+About: Rutgers University Minecraft worlds include 250th assets
+
+Last update: May 26, 2020
+
+### [VPVA-Games](https://github.com/RutgersGRID/VPVA-Games)
+
+About: Games for the Violence Prevention and Victim Assistance groups - game-based learning to teach modules on sexual harassment, etc.
+
+Last update: May 20, 2020
+
+### [GRID-Support](https://github.com/RutgersGRID/GRID-Support)
+
+About: Information about support needed for GRID products and services
+
+Each product or service should have its own repository and its support-related issues should be part of that repository. This will be a collection repo that serves as a support table of contents.
+
+Last update: May 15, 2020
+
+### [DOCS-support](https://github.com/RutgersGRID/DOCS-support)
+
+About: A place for all the small support tasks GRID takes to support other DOCS units (that don't belong to a larger project).
+
+Last update: May 5, 2020
+
+### [GRID-docs](https://github.com/RutgersGRID/GRID-docs)
+
+About: The idea behind this project is to create a space where we collect the knowledge we gain from our experiments, projects, and professional development. These can each live in their own repositories, web pages, projects, etc, but the goal is to have a Table of Contents full of our learnings. 
+
+Last update: April 28, 2020
+
+### [unity-development](https://github.com/RutgersGRID/unity-development)
+
+About: 
+
+Last update: April 27, 2020
+
+### [TeamSTEPPES](https://github.com/RutgersGRID/TeamSTEPPES)
+
+About: TeamSTEPPS is an evidence-based set of teamwork tools, aimed at optimizing patient outcomes by improving communication and teamwork skills among health care professionals.
+
+Last update: April 13, 2020
+
+### [Collab](https://github.com/RutgersGRID/Collab)
+
+About: This is the repository for all the GRID- Collabs we have with other departments.
+
+Last update: April 13, 2020
+
+### [GRID-Growth](https://github.com/RutgersGRID/GRID-Growth)
+
+About: Work and projects to grow the GRID department
+
+Last update: April 13, 2020
+
+### [ruopensimondemand](https://github.com/RutgersGRID/ruopensimondemand)
+
+About: RU Open Sim Worlds on Demand. On-Demand historical virtual worlds. These are available via Docker and the GRID K8 layer. Run your own in Docker or use or k8 service layer to get one of these worlds on demand.
+
+Last update: April 11, 2020
+
+### [CAMILE](https://github.com/RutgersGRID/CAMILE)
+
+About: Language Machine Learning. ML-Cultural-Language-Learning
+
+Last update: April 10, 2020
 
 ### [docker-opensim-simple](https://github.com/RutgersGRID/docker-opensim-simple)
 

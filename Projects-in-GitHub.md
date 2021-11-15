@@ -33,11 +33,259 @@
     - [Rutgers-Unity3D-World](#rutgers-unity3d-world)
     - [Rutgers-Unity3D-Start-Kit](#rutgers-unity3d-start-kit)
 
-### []()
+### [virtualLabs](https://github.com/RutgersGRID/virtualLabs)
+
+About: Services: Services may include any or all the following (and possibly more):
+
+advising on best practices for media for remote learning and simulated experiments
+advising on best practices for instructional design for remote learning and simulated experiments
+advising on best tools for game or simulation creation
+documentation for all of the above
+creation of custom tools to allow clients to create their own games or simulations
+creation of custom game or simulation
+
+Last update: August 21, 2020
+
+### [CookOrientationandCommunity](https://github.com/RutgersGRID/CookOrientationandCommunity)
+
+About: A project to create a Cook campus/SEBS Community page/content with Michael Green
+
+Last update: July 6, 2020
+
+### [k8s-hubs](https://github.com/RutgersGRID/k8s-hubs)
+
+About: Rutgers Virtual Worlds (RVW)
+
+Last update: July 6, 2020
+
+### [RUOnlineCon](https://github.com/RutgersGRID/RUOnlineCon)
 
 About: 
 
-Last update: 
+Last update: June 16, 2020
+
+### [autonomous-car-workshop](https://github.com/RutgersGRID/autonomous-car-workshop)
+
+About: Autonomous Car Workshop
+Based on the Foocars and Donkey Car project a 6 session autonomous car online workshop.
+
+Last update: June 15, 2020
+
+### [New-Brunswick-Virtual-Student-Orientation](https://github.com/RutgersGRID/New-Brunswick-Virtual-Student-Orientation)
+
+About: A project to make student orientation for Rutgers-New Brunswick virtual. This project will at least partially be in Virtual Worlds and is also related with the Library Orientation project.
+
+Last update: June 8, 2020
+
+### [The New Canny Valley](https://github.com/RutgersGRID/TheNewCannyValley)
+
+About: How AI has helped skip the uncanny valluer and fool humans into thinking things are real.
+
+Last update: May 28, 2020
+
+### [minecraftworlds](https://github.com/RutgersGRID/minecraftworlds)
+
+About: Rutgers University Minecraft worlds include 250th assets
+
+Last update: May 26, 2020
+
+### [VPVA-Games](https://github.com/RutgersGRID/VPVA-Games)
+
+About: Games for the Violence Prevention and Victim Assistance groups - game-based learning to teach modules on sexual harassment, etc.
+
+Last update: May 20, 2020
+
+### [GRID-Support](https://github.com/RutgersGRID/GRID-Support)
+
+About: Information about support needed for GRID products and services
+
+Each product or service should have its own repository and its support-related issues should be part of that repository. This will be a collection repo that serves as a support table of contents.
+
+Last update: May 15, 2020
+
+### [DOCS-support](https://github.com/RutgersGRID/DOCS-support)
+
+About: A place for all the small support tasks GRID takes to support other DOCS units (that don't belong to a larger project).
+
+Last update: May 5, 2020
+
+### [GRID-docs](https://github.com/RutgersGRID/GRID-docs)
+
+About: The idea behind this project is to create a space where we collect the knowledge we gain from our experiments, projects, and professional development. These can each live in their own repositories, web pages, projects, etc, but the goal is to have a Table of Contents full of our learnings. 
+
+Last update: April 28, 2020
+
+### [unity-development](https://github.com/RutgersGRID/unity-development)
+
+About: 
+
+Last update: April 27, 2020
+
+### [TeamSTEPPES](https://github.com/RutgersGRID/TeamSTEPPES)
+
+About: TeamSTEPPS is an evidence-based set of teamwork tools, aimed at optimizing patient outcomes by improving communication and teamwork skills among health care professionals.
+
+Last update: April 13, 2020
+
+### [Collab](https://github.com/RutgersGRID/Collab)
+
+About: This is the repository for all the GRID- Collabs we have with other departments.
+
+Last update: April 13, 2020
+
+### [GRID-Growth](https://github.com/RutgersGRID/GRID-Growth)
+
+About: Work and projects to grow the GRID department
+
+Last update: April 13, 2020
+
+### [ruopensimondemand](https://github.com/RutgersGRID/ruopensimondemand)
+
+About: RU Open Sim Worlds on Demand. On-Demand historical virtual worlds. These are available via Docker and the GRID K8 layer. Run your own in Docker or use or k8 service layer to get one of these worlds on demand.
+
+Last update: April 11, 2020
+
+### [CAMILE](https://github.com/RutgersGRID/CAMILE)
+
+About: Language Machine Learning. ML-Cultural-Language-Learning
+
+Last update: April 10, 2020
+
+### [docker-opensim-simple](https://github.com/RutgersGRID/docker-opensim-simple)
+
+About: It is based on official mono docker image.
+
+Last update: April 10, 2020
+
+### [dreams-ps4](https://github.com/RutgersGRID/dreams-ps4)
+
+About: This is information, R&D and the area for all dreams information/projects.
+
+Last update: March 12, 2020
+
+### [Julia-Ritters-Collab](https://github.com/RutgersGRID/Julia-Ritters-Collab)
+
+About: This is the repository for all the Julia Ritters and GRID collab projects. Each New project with her will have their own project boards in this main project section. 
+
+Last update: March 12, 2020
+
+### [RUonline2020](https://github.com/RutgersGRID/RUonline2020)
+
+About: This is the github for RU online con 2020. This will include the game stuff that is needed plus getting ready for the conference with presentations, promotional items, dates and random tasks needed to be done.
+
+Last update: March 4, 2020
+
+### [ml-camile](https://github.com/RutgersGRID/ml-camile)
+
+About: 
+
+Last update: February 25, 2020 
+
+### [drupalsite](https://github.com/RutgersGRID/drupalsite)
+
+About: 
+
+Last update: February 5, 2020
+
+### [eSports](https://github.com/RutgersGRID/eSports)
+
+About: GRID working with eSports
+
+Last update: January 9, 2020 
+
+### [iCorps](https://github.com/RutgersGRID/iCorps)
+
+About: The Rutgers I-Corps Site Program is an immersive experiential learning opportunity to focus your team's efforts on better understanding the market potential for your technology or innovation. The program is based on Steve Blank's Lean Startup Method and the Business Model Canvas, requiring you to "Get Out of the Building" to do Customer Discovery Interviews to understand the value your technology offers in the real world. Every team that goes through I-Corps gets something different whether it's new thinking, new skills, new people, or new opportunities.
+
+Last update: January 9, 2020 
+
+### [Capstones](https://github.com/RutgersGRID/Capstones)
+
+About: Various work GRID does with Capstones
+
+Last update: January 9, 2020 
+
+### [Grants](https://github.com/RutgersGRID/Grants)
+
+About: Work done in pursuit of various grants
+
+Last update: January 9, 2020
+
+### [GRID-Presentations-and-Events](https://github.com/RutgersGRID/GRID-Presentations-and-Events)
+
+About: Repo for all of GRID presentation projects
+
+Last update: January 9, 2020
+
+### [Conference-Games](https://github.com/RutgersGRID/Conference-Games)
+
+About: A list of conference games powered by GRID
+
+Last update: January 9, 2020
+
+### [ml4inclusionandaccessilbity](https://github.com/RutgersGRID/ml4inclusionandaccessilbity)
+
+About: Machine Learning for Inclusion and Accessibility
+
+Last update: December 19, 2019
+
+### [k8s-maintenance](https://github.com/RutgersGRID/k8s-maintenance)
+
+About: 
+
+Last update: December 10, 2019
+
+### [hubs-cloud](https://github.com/orgs/RutgersGRID/repositories?page=4)
+
+About: Resources for self hosted Hubs Cloud instances. This repo contains docs for the (alpha) Hubs Cloud tooling, which allows you to run your own hub on AWS (and soon other cloud providers.) This alpha version is available for use for non-commercial purposes.
+
+Last update: November 22, 2019
+
+### [mlnotebooks](https://github.com/RutgersGRID/mlnotebooks)
+
+About: ML Notebooks Created by and for GRID
+
+Last update: November 6, 2019
+### [mlemotionandlanguage](https://github.com/RutgersGRID/mlemotionandlanguage)
+
+About: Language Aquistion with Machine Learning and Emotion
+
+Last update: October 30, 2019
+
+### [Pixel8r](https://github.com/RutgersGRID/Pixel8r)
+
+About: Giant Controller + Interactive Software for demos!
+
+Last update: October 23, 2019
+
+### [rpi-opencv-buster](https://github.com/RutgersGRID/rpi-opencv-buster)
+
+About: Following the procedure at Pyimage search this is a docker that compiles the opencv source for rpi buster.
+
+Last update: October 22, 2019
+
+### [arbortrail](https://github.com/RutgersGRID/arbortrail)
+
+About: Based on graphics, appears to be maps of different trails on campus. 
+
+Last update: October 15, 2019
+### [arbortrailunity](https://github.com/RutgersGRID/arbortrailunity)
+
+About: Arbor Trail Unity Source Code
+
+Last update: August 24, 2019
+
+### [pixelwall](https://github.com/RutgersGRID/pixelwall)
+
+About: This project is an implementation of an LED wall controlled through the internet via the REST API. This repository holds the code required for setting up the physical microcontroller and LED strip in order to properly receive and display images from the server.
+
+Last update: May, 17,2019
+
+### [ansible-mozilla_hubs](https://github.com/RutgersGRID/ansible-mozilla_hubs)
+
+About: 
+
+Last update: April 25, 2019
 
 ### [RasPIoT](https://github.com/RutgersGRID/RasPIoT)
 
@@ -62,7 +310,6 @@ Last update: March 06, 2018
 About: Introduction to the interactive pixel project. Multiplayer wall of pixels.
 
 Last update: December 20, 2017
-
 
 ### [ruarconferencegame](https://github.com/RutgersGRID/ruarconferencegame)
 

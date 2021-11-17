@@ -33,6 +33,109 @@
     - [Rutgers-Unity3D-World](#rutgers-unity3d-world)
     - [Rutgers-Unity3D-Start-Kit](#rutgers-unity3d-start-kit)
 
+### []()
+
+About: 
+
+Last update: , 2020 
+
+### [k8s-main](https://github.com/RutgersGRID/k8s-main)
+
+About: 
+
+Last update: November 24, 2020 
+
+### [byrneseminar2020fa](https://github.com/RutgersGRID/byrneseminar2020fa)
+
+About: Mobile XR application for Byrne Seminar 2020 fa
+
+Last update: November 16, 2020 
+
+### [answer-2020-STD-Basics-Unity--Obsolete](https://github.com/RutgersGRID/answer-2020-STD-Basics-Unity--Obsolete)
+
+About: Answer's STD Basics Quiz converted to a Unity project
+
+Last update: November 3, 2020 
+
+### [Course-Design](https://github.com/RutgersGRID/Course-Design)
+
+About: This is a catch-all repo for courses and course-design that GRID assists with -- courses that are more fully GRID's (such as the Byrne seminar) or that are repeated by GRID should have their own Repo.
+
+Last update: October 26, 2020 
+
+### [2020FAByrneSeminar](https://github.com/RutgersGRID/2020FAByrneSeminar)
+
+About: Critical Response Process Training / Community Impact
+
+Last update: October 13, 2020
+
+### [equine-4-kids-2020](https://github.com/RutgersGRID/equine-4-kids-2020)
+
+About: 
+
+Last update: October 5, 2020
+
+### [camile-pretotype-site](https://github.com/RutgersGRID/camile-pretotype-site)
+
+About: Just a place to hold our pretotype site for CAMILE.
+
+Last update: September 25, 2020
+
+### [vue-nuxt-tensorflow](https://github.com/RutgersGRID/vue-nuxt-tensorflow)
+
+About: Vue using Nuxt Template using Tensorflow as a One Page App
+
+Last update: September 23, 2020
+
+### [scupconference](https://github.com/RutgersGRID/scupconference)
+
+About: Society for College & University Planning Conference 2020. 
+
+Last update: September 14, 2020
+
+### [Virtual Worlds](https://github.com/RutgersGRID/virtualworlds)
+
+About: New technology introduced to Rutgers, with the ability to design your own world and teleport. 
+
+Last update: September 8, 2020
+
+### [foocars](https://github.com/RutgersGRID/foocars)
+
+About: Low Cost Racing Autonomous Vehicles: RC Cars to Power Wheels Racers
+
+Last update: August 27, 2020
+
+### [answergames](https://github.com/RutgersGRID/answergames)
+
+About: This is work GRID did for ANSWER in 2016
+
+Last update: August 26, 2020
+
+### [Answer-Games](https://github.com/RutgersGRID/Answer-Games-2020)
+
+About: This new repository was created in August 2020, for any new work done for Answer. The previous answergames was a clone of a repo Kenny created and would not let me create new projects and new issues.
+
+Last update: August 26, 2020
+
+### [RutgersArborTrailAdventure](https://github.com/RutgersGRID/RutgersArborTrailAdventure)
+
+About: 
+
+Last update: August 25, 2020
+
+### [Nutrition-Games](https://github.com/RutgersGRID/Nutrition-Games)
+
+About: Client: Sara Elnakib & Erin Comollo
+
+- Ingredients Trivia http://bit.ly/ingredients-trivia
+- Food Factory http://bit.ly/food-factory
+- Plants Close Up http://bit.ly/plants-close-up
+- Plant We Eat http://bit.ly/plant-we-eat
+- Farmers' Market http://bit.ly/farmers-food-market
+- Puzzle bit.ly/rainbow-puzzle
+
+Last update: August 24, 2020
+
 ### [virtualLabs](https://github.com/RutgersGRID/virtualLabs)
 
 About: Services: Services may include any or all the following (and possibly more):

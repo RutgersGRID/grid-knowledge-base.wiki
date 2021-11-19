@@ -36,97 +36,151 @@
 
 About: 
 
-Last update: , 2020
+Last update: , 2021
+
+### [ARProject3DCore](https://github.com/RutgersGRID/ARProject3DCore)
+
+About: 
+
+Last update: September 2, 2021
+
+### [NutritionDairyGame](https://github.com/RutgersGRID/NutritionDairyGame)
+
+About: 
+
+Last update: September 2, 2021
+
+### [pixelserver](https://github.com/RutgersGRID/pixelserver)
+
+About: Server handling communications with our led pixel wall
+
+Last update: August 3, 2021
+
+### [devops-git-actions](https://github.com/RutgersGRID/devops-git-actions)
+
+About: 
+
+Last update: July 29, 2021
+
+### [chameleon-edge](https://github.com/RutgersGRID/chameleon-edge)
+
+About: 
+
+Last update: July 19, 2021
+
+### [GRID-website](https://github.com/RutgersGRID/GRID-website)
+
+About: All projects and tasks related to GRID website
+
+Last update: May 26, 2021
+
+### [k8s-drupal](https://github.com/RutgersGRID/k8s-drupal)
+
+About: This project will allow you to spin up a Drupal website in a Kubernetes cluster. Althought not coded to a single use case, the project documentation on the Wiki is focused on the GRID website.
+
+Last update: May 12, 2021
+
+### [equine-4-kids-site](https://github.com/RutgersGRID/equine-4-kids-site)
+
+About: 
+
+Last update: April 27, 2021
+
+### [RutgersDay-WebPage-2021](https://github.com/RutgersGRID/RutgersDay-WebPage-2021)
+
+About: 
+
+Last update: April 23, 2021
 
 ### [FunOnTheFarm](https://github.com/RutgersGRID/FunOnTheFarm)
 
 About: 
 
-Last update: April 7, 2020
+Last update: April 7, 2021
 
 ### [UniversityLibraries](https://github.com/RutgersGRID/UniversityLibraries)
 
 About: Project involving the RU University Libraries and Virtual Worlds
 
-Last update: April 6, 2020
+Last update: April 6, 2021
 
 ### [therapy-office](https://github.com/RutgersGRID/therapy-office)
 
 About: Hubs based Therapy Office
 
-Last update: Match 31, 2020
+Last update: Match 31, 2021
 
 ### [DRC-Virtual-Tour-Rika-2021](https://github.com/RutgersGRID/DRC-Virtual-Tour-Rika-2021)
 
 About: 
 
-Last update: March 22, 2020 
+Last update: March 22, 2021 
 
 ### [New-Jersey-Book-Symposium-Exhibit-Due-November-1st](https://github.com/RutgersGRID/New-Jersey-Book-Symposium-Exhibit-Due-November-1st)
 
 About: Client: Sonia Yaco, Amanda Thackray
 
-Last update: March 22, 2020 
+Last update: March 22, 2021 
 
 ### [k8s-ml](https://github.com/RutgersGRID/k8s-ml)
 
 About: 
 
-Last update: March 15, 2020 
+Last update: March 15, 2021 
 
 ### [RUOnlineCon2020](https://github.com/RutgersGRID/RUOnlineCon2020)
 
 About: 
 
-Last update: February 22, 2020 
+Last update: February 22, 2021 
 
 ### [answer-2020-adolescent-journey-answer](https://github.com/RutgersGRID/answer-2020-adolescent-journey-answer)
 
 About: Recreation of the Adolescent Journey game in HTML5 (instead of Flash)
 
-Last update: February 22, 2020 
+Last update: February 22, 2021
 
 ### [Nutrition-Games-Site](https://github.com/RutgersGRID/Nutrition-Games-Site)
 
 About: 
 
-Last update: February 22, 2020 
+Last update: February 22, 2021 
 
 ### [answer-2020-dont-pass-it-along-game](https://github.com/RutgersGRID/answer-2020-dont-pass-it-along-game)
 
 About: conversion of flash game to html5
 
-Last update: February 17, 2020 
+Last update: February 17, 2021 
 
 ### [answer-2020-sexual-behaviors-hi-low-no-risk-game](https://github.com/RutgersGRID/answer-2020-sexual-behaviors-hi-low-no-risk-game)
 
 About: A conversion of a flash game for answer.rutgers.edu
 
-Last update: February 15, 2020 
+Last update: February 15, 2021 
 
 ### [unity-ci-cd](https://github.com/RutgersGRID/unity-ci-cd)
 
 About: 
 
-Last update: February 4, 2020 
+Last update: February 4, 2021 
 
 ### [VPVA-In-Their-Shoes](https://github.com/RutgersGRID/VPVA-In-Their-Shoes)
 
 About: 
 
-Last update: February 4, 2020 
+Last update: February 4, 2021 
 
 ### [Healthcare-Interpretation-2021](https://github.com/RutgersGRID/Healthcare-Interpretation-2021)
 
 About: 
 
-Last update: February 4, 2020 
+Last update: February 4, 2021 
 
 ### [answer-2020-sexual-orientation-obi-model-game](https://github.com/RutgersGRID/answer-2020-sexual-orientation-obi-model-game)
 
 About: 
 
-Last update: January 19, 2020 
+Last update: January 19, 2021 
 
 ### [answer-2020-birth-control-effectiveness-answer](https://github.com/RutgersGRID/answer-2020-birth-control-effectiveness-answer)
 

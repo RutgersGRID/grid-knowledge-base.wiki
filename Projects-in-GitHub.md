@@ -32,11 +32,128 @@
     - [negotiation-project](#negotiation-project)
     - [Rutgers-Unity3D-World](#rutgers-unity3d-world)
     - [Rutgers-Unity3D-Start-Kit](#rutgers-unity3d-start-kit)
-### []()
+### [coLABArts-Shelter](https://github.com/RutgersGRID/coLABArts-Shelter)
+
+About: SHELTER is a game about residents of one government subsidized building. It focuses on the obstacles these individuals must overcome to simply survive and continue on with their journey. It shines a light on organizations that provide a helping hand to those who need, and seek out, support.
+
+Last update: December 1, 2021
+
+### [shelterpreview](https://github.com/RutgersGRID/shelterpreview)
 
 About: 
 
-Last update: , 2021
+Last update: November 30, 2021
+
+### [VPVA-Andrea](https://github.com/RutgersGRID/VPVA-Andrea)
+
+About: 
+
+Last update: November 29, 2021
+
+### [unity-api-consumer](https://github.com/RutgersGRID/unity-api-consumer)
+
+About: The data workflow will consist of two processes run on cron jobs:
+
+Step 1: Creation of data export(s)
+Step 2: Pull export(s) and create report
+
+Last update: November 24, 2021
+
+### [SSW-CYOA](https://github.com/RutgersGRID/SSW-CYOA)
+
+About: 
+
+Last update: November 13, 2021
+
+### [grid-knowledge-base](https://github.com/RutgersGRID/grid-knowledge-base)
+
+About: 
+
+Last update: November 5, 2021
+
+### [EquineExercisingHorsepower](https://github.com/RutgersGRID/EquineExercisingHorsepower)
+
+About: 
+
+Last update: November 3, 2021
+
+### [hellosensehat-docker-rpi](https://github.com/RutgersGRID/hellosensehat-docker-rpi)
+
+About: Demonstration of using the Sense Hat with Raspberry Pi and Docker. Testing deployment to chi@edge
+
+Last update: November 1, 2021
+
+### [drc-vrtour-dms](https://github.com/RutgersGRID/drc-vrtour-dms)
+
+About: The Douglass Residential College Virtual Tour created by Docs Media Services
+
+Last update: October 27, 2021
+
+### [VPVA-Kai](https://github.com/RutgersGRID/VPVA-Kai)
+
+About: 
+
+Last update: October 21, 2021
+
+### [unity-ci-cd-demo](https://github.com/RutgersGRID/unity-ci-cd-demo)
+
+About: 
+
+Last update: October 20, 2021
+
+### [VPVA](https://github.com/RutgersGRID/VPVA)
+
+About: VPVA: In Their Shoes games
+
+Last update: October 18, 2021
+
+### [python-devops](https://github.com/RutgersGRID/python-devops)
+
+About: 
+
+Last update: October 12, 2021
+
+### [hubs](https://github.com/RutgersGRID/hubs)
+
+About: Duck-themed multi-user virtual spaces in WebVR. Built with A-Frame.
+
+Last update: October 1, 2021
+
+### [GRID-DEVOPS](https://github.com/RutgersGRID/GRID-DEVOPS)
+
+About: GRID-DEVOPS is a group within Game Research & Immersive Design (GRID) with focus on the development,implementation and maintenance of cool projects.
+
+Last update: September 16, 2021
+
+### [2021-NewMedia-Virtual-Tour](https://github.com/RutgersGRID/2021-NewMedia-Virtual-Tour)
+
+About: A repo for the files so they can be tested
+
+Last update: September 9, 2021
+
+### [grid05-cron](https://github.com/RutgersGRID/grid05-cron)
+
+About: 
+
+Last update: September 8, 2021
+
+### [NutritionPartsofAPlant](https://github.com/RutgersGRID/NutritionPartsofAPlant)
+
+About: 
+
+Last update: September 2, 2021
+
+### [NutritionMyPlate](https://github.com/RutgersGRID/NutritionMyPlate)
+
+About: 
+
+Last update: September 2, 2021
+
+### [SCUP-Conference](https://github.com/RutgersGRID/SCUP-Conference)
+
+About: VoorHees Mall XR Tour
+
+Last update: September 2, 2021
 
 ### [ARProject3DCore](https://github.com/RutgersGRID/ARProject3DCore)
 

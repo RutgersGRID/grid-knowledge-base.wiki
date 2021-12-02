@@ -8,8 +8,7 @@
 
 ## Consulting
 
-### Grant Games
-
+## Grant Games
 ## Curriculum Design
 ## ??? Games of ??? ???
 

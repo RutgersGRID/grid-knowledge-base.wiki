@@ -26,7 +26,16 @@
 ### Julia Ritters Art Show
 ### Capstones
 ### Program design/consulting (SC+I Game Prod)
-### 
+### ??? ??? VR
+### Cost Accossible
+### Game Rased Learning Research/consulting 
+### Lori Hogart Police/Civilian interaction VR experience 
+### Grant writing assistance 
+### Future Diabetes game *(Lori- contacts)
+### Technology Research and Testing 
+### Mobile App Development 
+
+## Ethics Inclusivity
 ### 
 ### 
 ### 

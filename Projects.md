@@ -1,7 +1,7 @@
 
 [Projects in GitHub](Projects-in-GitHub.md)
 
-## GRID POwered Experiences
+## GRID Powered Experiences
 
 ### Brush Bots
 ### 250 Timeline Photobooth
@@ -35,8 +35,28 @@
 ### Technology Research and Testing 
 ### Mobile App Development 
 
-## Ethics Inclusivity
-### 
-### 
-### 
 
+## Ethics Inclusivity
+
+### ??? ??? technology
+### Autism Games and Machine learning 
+### Assisting same tech ???
+### Microsoft Adaptive controller 
+### Accessibility 
+### ??? devices 
+### Machine learning for ???
+### Web to ??? and ???
+### Interactive display
+### ???
+### ??? ???
+
+## Virtual Worlds
+### Pixel wall
+### 
+### 
+### 
+### 
+### 
+### 
+### 
+### 

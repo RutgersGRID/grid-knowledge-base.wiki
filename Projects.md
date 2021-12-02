@@ -1,10 +1,15 @@
 
 [Projects in GitHub](Projects-in-GitHub.md)
 
+## GRID POwered Experiences
+
 ### Brush Bots
-
-* Tag: GRID Powered Experiences
-
 ### 250 Timeline Photobooth
 
-* Tag: GRID Powered Experiences
+## Consulting
+
+### Grant Games
+
+## Curriculum Design
+## ??? Games of ??? ???
+

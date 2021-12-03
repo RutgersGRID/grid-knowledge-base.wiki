@@ -10,7 +10,7 @@
 ### 250 Vault 
 ### Semester in a day
 ### RU IT Conference App/Game 
-### Old ??? (??? demo
+### Old ??? ??? demo
 ### Passport to XR
 ### Collaborate 
 
@@ -71,4 +71,68 @@
 ### Arbor trail clones 
 ### J&J Capstones 
 ### Order stickers - J&J capstone? -Order library shelves 
-### 
+### WE R Wellness
+### Busch goose 
+### University Inn Arbor trail 
+### Herbarium 
+### Summer session orientation 
+### Physical ???
+
+
+## Course content
+
+### Don't pass it along
+### Decision trail
+### Alligator story
+### Scrap it or save it 
+### Insecurity 
+### ??? ??? Informed care
+### Elena's Story - Financial ???
+### Shine ???
+### Lauren's Story - economical empowerment
+### ??? Presentation - Gender roles 
+### Poutoons Animations
+### Identify ??? of violence 
+### Deana's Story - economic resources 
+### Put your knowledge to the txt 
+### Emg sim 
+
+
+## Marketing 
+
+### China GRID Presentation
+### GRID Website
+### ??? Presentation
+### CMSCE Support
+### Media services support
+### Maker space support 
+### VR demos 
+
+
+## Grid coursework 
+
+### AI Makerfair 
+### K-12 Maker fair 
+### Rutgers CMSCE Spring Makers Series 
+
+
+## Community Support/Network
+
+### Game tech archiving
+### Game library ???
+### Game Jam Hosting
+### RU Game lab powered by GRID 
+### Game library
+### Esportz
+### Makerspace workshops 
+### Ragnor's Adventure 
+### Virtualization for same archval
+### Paper game maker 
+### CMSCE + Grid Collabs 
+### Low cost VR Hits (google ???)
+### Drones
+### 360 cams
+### Game library dev book 
+### VR room 
+### RU Greasy PPPWRS
+

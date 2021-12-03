@@ -3,6 +3,8 @@
 
 ## GRID Powered Experiences
 
+<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/GRIDPoweredExperiences.jpg" width="200">
+
 ### Brush Bots
 ### 250 Timeline Photobooth
 ### Cannon Race 
@@ -16,6 +18,8 @@
 
 
 ## Consulting
+
+<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/Consulting.jpg" width="200">
 
 ### Grant Games
 ### Curriculum Design
@@ -38,6 +42,8 @@
 
 ## Ethics Inclusivity
 
+<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/Ethics&Inclusivity.jpg" width="200">
+
 ### ??? ??? technology
 ### Autism Games and Machine learning 
 ### Assisting same tech ???
@@ -51,6 +57,8 @@
 ### ??? ???
 
 ## Virtual Worlds
+
+<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/VirtualWorlds.jpg" width="200">
 
 ### Pixel wall
 ### Pixel wall
@@ -66,6 +74,8 @@
 
 ## Location specific experiences 
 
+<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/LocationSpecificServices.jpg" width="200">
+
 ### Student Orientation ???
 ### SHP orientation
 ### Arbor trail clones 
@@ -80,6 +90,8 @@
 
 
 ## Course content
+<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/CourseContent.jpg" width="200">
+
 
 ### Don't pass it along
 ### Decision trail
@@ -100,6 +112,8 @@
 
 ## Marketing 
 
+<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/Marketing.jpg" width="200">
+
 ### China GRID Presentation
 ### GRID Website
 ### ??? Presentation
@@ -110,6 +124,7 @@
 
 
 ## Grid coursework 
+<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/GRIDCoursework.jpg" width="200">
 
 ### AI Makerfair 
 ### K-12 Maker fair 
@@ -117,6 +132,7 @@
 
 
 ## Community Support/Network
+<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/CommunitySupport.jpg" width="200">
 
 ### Game tech archiving
 ### Game library ???

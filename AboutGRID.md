@@ -1,4 +1,3 @@
-
 # GRID
 
 GRID is [Game Research & Immersive Design](https://grid.rutgers.edu/).
@@ -27,8 +26,10 @@ Michael Gradin
 
 Rangoli Mittal - 
 
-#### GRID Alumni
+### GRID Alumni
 
 Madeline Hagan
+
 Zach Pinner
+
 Sagarika Rana

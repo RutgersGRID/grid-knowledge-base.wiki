@@ -13,10 +13,7 @@ Rutgers Continuing Studies has many other  [departments](https://docs.rutgers.ed
 
 Rick Anderson is our Director. Rick also holds the title of Director of Virtual Worlds.
 
-> Rick Anderson is Director of Virtual Worlds for Rutgers University and directs Game Research and Immersive Design (GRID), a part of Teaching and Learning with Technology (TLT). He's demonstrated a commitment to active learning by sponsoring and mentoring the Information and Informations (ITI) Capstone project for the last ten years. The students make a thing and pitch it as
-a product for their own company. He is currently working with faculty from the social sciences and
-the humanities to integrate the latest in machine learning and game technology to create
-immersive and interactive learning assignments
+> Rick Anderson is Director of Virtual Worlds for Rutgers University and directs Game Research and Immersive Design (GRID), a part of Teaching and Learning with Technology (TLT). He's demonstrated a commitment to active learning by sponsoring and mentoring the Information and Informatics (ITI) Capstone project for the last ten years. The students make a thing and pitch it as a product for their own company. He is currently working with faculty from the social sciences and the humanities to integrate the latest in machine learning and game technology to create immersive and interactive learning assignments.
 
 Yuri Alegria
 

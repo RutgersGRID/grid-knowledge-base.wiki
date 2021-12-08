@@ -19,7 +19,8 @@ Yuri Alegria
 
 > Yuri Alegria is a DevOps Engineer at Rutgers Continuing Studies. He has worked on the IT field for over 20 years, focusing initially on application development and network infrastructure. He has a B.S. in Computer Science and Mathematics and a M.S. in Computer Science. Yuri initiated at Rutgers on 2013, among his accomplishments are the development of the initial NJ Databook database app, architect faculty and division applications and websites and the full operation of University LMS Canvas application development for course provision and student enrollment. He also has experience in system integrations, containerization with Docker and Kubernetes, and cloud infrastructure and architecture on AWS, GCP and Azure. His latest IT field incursions are machine learning, artificial neural networks and data analysis. 
 
-Kenny Chen - 
+Kenny Chen
+> Kenny Chen is the Lead Designer for Game Research and Immersive Design (GRID) at Rutgers Continuing Studies and has been part of GRID since it's founding. Kenny has created dozens of interactive educational experiences, ranging from educational games to augmented reality applications, workshops, and virtual spaces.
 
 Michael Gradin
 > Michael "Maka" Gradin is the Assistant Director of Game Research and Immersive Design (GRID) at Rutgers Continuing Studies. He has worked as an EdTech professional for more than 20 years, including several years at startups. Maka has also been an adjunct professor of Game Design and is a founding member of two game design studios, Cooperative Shenanigans and Quixotic Games where he helped design more than 30 published board games, plus a handful of digital works.

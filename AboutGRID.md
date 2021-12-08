@@ -4,7 +4,7 @@ GRID is [Game Research & Immersive Design](https://grid.rutgers.edu/).
 
 GRID is part of the [Teaching and Learning with Technology](https://tlt.rutgers.edu/) in [Rutgers Division of Continuing Studies](https://docs.rutgers.edu/).
 
-GRID is a sibling unit to the [Office of Instructional Design](https://oid.rutgers.edu/), the [New Media Production](https://tlt.rutgers.edu/services/media-production), and [ITACS](https://docs.rutgers.edu/departments/information-technology-continuing-studies-itacs)
+GRID is a sibling unit to the [Office of Instructional Design](https://oid.rutgers.edu/), the [New Media Production](https://tlt.rutgers.edu/services/media-production).
 
 Rutgers Continuing Studies has many other  [departments](https://docs.rutgers.edu/departments). We sometimes work with these other departments.
 

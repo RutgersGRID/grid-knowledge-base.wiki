@@ -6,6 +6,7 @@
 <img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/GRIDPoweredExperiences.jpg" width="200">
 
  - Brush Bots
+    - Partnered with CMSCE, this project had robotic tooth brush bots.
  - 250 Timeline Photobooth
  - Cannon Race 
  - Rutgers Day

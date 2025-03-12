@@ -1,26 +1,105 @@
-Depending on your role at GRID, you may need access to specific tools, folders, software, or physical spaces.
+# Onboarding
 
-If any of these links are no longer working, please contact grid@docs.rutgers.edu and let them know.
+## Getting Started Checklist
 
-## GitHub
+- [ ] Complete HR paperwork
+- [ ] Obtain employee ID
+- [ ] Set up email account
+- [ ] Join communication channels
+- [ ] Access key systems
+- [ ] Complete required training
 
-GitHub is an online tool that makes it easier for people to manage project work, collaborate, and update work as changes as made. It can be used to track all changes made to software, a web site, or even online repositories of information like this [GRID Wiki](Home.md).
+## Account Setup
 
-They offer an [Introduction to GitHub](https://lab.github.com/githubtraining/introduction-to-github) Learning Lab which will walk you through several steps.
+### University Accounts
 
-Depending on your role, you may be granted access to all of GRID's GitHub repositories or granted access to individual projects you will be working on.
+- **Employee ID**: How to obtain your employee ID
+  - Visit [location/website]
+  - Required documents: [list documents]
+  - Processing time: [timeframe]
+  - Contact person: [name/email]
 
-### [Rutgers Univeristy Game Research and Immersive Design (GRID)'s GitHub account](https://github.com/RutgersGRID)
+- **Email Account**: Setting up your Rutgers email
+  - Access the [NetID Service Center](https://netid.rutgers.edu)
+  - Activation process
+  - Email best practices
 
-## Microsoft Tools
+### External Systems
 
-Full time hires will get an account for Microsoft Connect, which includes email, calendaring, and access to Microsoft Teams.
+- **[GitHub](github.md)**: Joining the [Rutgers GRID Organization](https://github.com/RutgersGRID)
+  - You will need a GitHub account.
+  - Ask your supervisor (or Maka) for an invite and give them your GitHub username.
 
-Part time and student hires may not get an account on this system, but are very likely to gain access to specific folders so they can collaborate on work.
+- **Slack**: 
+  - If you were not added to Slack before joining the team, ask your supervisor (or Maka) for an invite.
+    - Usually you will be invited using your netid@rutgers.edu address.
+  - Channel guide - there are a lot of channels -- some are dedicated to specific projects.
+    - Examples:
+      - #grid-virtualworlds
+      - #grid-ml-ai
+      - #grid-lab
+  - You'll be invited to any channels you'll need. If you're not sure, ask if there is a channel dedicated to any project you're working on.
 
-A lot of the work in these folders is produced in Word, Excel, or Powerpoint.
+- **Box.com** - Box.com is for sharing files.
+  - We don't use this a lot, but sometimes it is used when we need to share material with folks outside UOES.
+  - If we need to use this, a specific folder will be shared with you.
 
-## Box
+- **Microsoft SharePoint**: Collaborative documents
+  - Access requirements
+  - Document library overview
+  - Version control guidelines
 
-Sometimes, especially when we have a lot of binary files, like art assets or images or videos, we use Box to store them.
+- **Monday.com**: Project management
+  - Account setup
+  - Board overview
+  - Task management process
+
+### New Employee Resources
+
+- First week guide
+- Mentorship program
+- Training resources
+- FAQ for new team members
+
+## External Resources
+
+### Key University Links
+
+- [University Office of Educational Services (UOES)](https://uoes.rutgers.edu)
+  - Department overview
+  - Relevant contacts
+  - Services offered
+
+### Development Resources
+
+- [GitHub Organization](https://github.com/RutgersGRID)
+  - Repository overview
+  - Contribution guidelines
+  - Code review process
+
+### Communication Channels
+
+- Slack workspace guide
+  - Channel directory
+  - Communication protocols
+  - Support channels
+
+### File Storage
+
+- Box.com shared folders
+  - Access levels
+  - Organization system
+  - Best practices for file management
+
+- Microsoft SharePoint resources
+  - Document libraries
+  - Collaborative features
+  - Integration with other tools
+
+### Project Management
+
+- Monday.com workspace
+  - Board directory
+  - Workflow overview
+  - Reporting features
 

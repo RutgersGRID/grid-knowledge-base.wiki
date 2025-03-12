@@ -1,155 +1,18 @@
+# Projects
 
-[Projects in GitHub](Projects-in-GitHub.md)
+## The Emergent Technology staff of UOES is working on several projects at any time.
 
-## GRID Powered Experiences
+### Current Projects
 
-<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/GRIDPoweredExperiences.jpg" width="200">
+Our current projects include several machine learning and ai endeavors, plus creating workshops to help Rutgers faculty learn more about emergent technologies and how to apply them to their courses.
 
- - Brush Bots
-    - Partnered with CMSCE, this project had robotic tooth brush bots.
- - 250 Timeline Photobooth
- - Cannon Race 
- - Rutgers Day
- - 250 Vault 
- - Semester in a day
- - RU IT Conference App/Game 
- - Old ??? ??? demo
- - Passport to XR
- - Collaborate 
+### Previous Projects
 
+Before UOES was formed in 2024, the Emergent Technology staff were part of the Game Research and Immersive Design unit, called GRID.
 
-## Consulting
+You can review a list of these projects on the [GRID Projects page](GRIDProjects.md).
 
-<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/Consulting.jpg" width="200">
+### Projects in GitHub
 
- - Grant Games
- - Curriculum Design
- - ??? Games of ??? ???
- - ??? ??? make and ditch a ??? 
- - Consulting 
- - Faculty ???
- - Julia Ritters Art Show
- - Capstones
- - Program design/consulting (SC+I Game Prod)
- - ??? ??? VR
- - Cost Accossible
- - Game Rased Learning Research/consulting 
- - Lori Hogart Police/Civilian interaction VR experience 
- - Grant writing assistance 
- - Future Diabetes game *(Lori- contacts)
- - Technology Research and Testing 
- - Mobile App Development 
-
-
-## Ethics Inclusivity
-
-<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/Ethics&Inclusivity.jpg" width="200">
-
- - ??? ??? technology
- - Autism Games and Machine learning 
- - Assisting same tech ???
- - Microsoft Adaptive controller 
- - Accessibility 
- - ??? devices 
- - Machine learning for ???
- - Web to ??? and ???
- - Interactive display
- - ???
- - ??? ???
-
-## Virtual Worlds
-
-<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/VirtualWorlds.jpg" width="200">
-
- - Pixel wall
- - Pixel wall
- - Virtual Worlds Buisness school
- - Rutgers Minecraft
- - Union Negotiation 
- - Minecraft 250 ???
- - Second life 
- - ??? but for who?
- - Virtual World??? Mozilla Hubs
- - Pop worlds 
- - Virtual theater 
-
-## Location specific experiences 
-
-<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/LocationSpecificServices.jpg" width="200">
-
- - Student Orientation ???
- - SHP orientation
- - Arbor trail clones 
- - J&J Capstones 
- - Order stickers - J&J capstone? -Order library shelves 
- - WE R Wellness
- - Busch goose 
- - University Inn Arbor trail 
- - Herbarium 
- - Summer session orientation 
- - Physical ???
-
-
-## Course content
-<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/CourseContent.jpg" width="200">
-
-
- - Don't pass it along
- - Decision trail
- - Alligator story
- - Scrap it or save it 
- - Insecurity 
- - ??? ??? Informed care
- - Elena's Story - Financial ???
- - Shine ???
- - Lauren's Story - economical empowerment
- - ??? Presentation - Gender roles 
- - Poutoons Animations
- - Identify ??? of violence 
- - Deana's Story - economic resources 
- - Put your knowledge to the txt 
- - Emg sim 
-
-
-## Marketing 
-
-<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/Marketing.jpg" width="200">
-
- - China GRID Presentation
- - GRID Website
- - ??? Presentation
- - CMSCE Support
- - Media services support
- - Maker space support 
- - VR demos 
-
-
-## Grid coursework 
-<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/GRIDCoursework.jpg" width="200">
-
- - AI Makerfair 
- - K-12 Maker fair 
- - Rutgers CMSCE Spring Makers Series 
-
-
-## Community Support/Network
-<img src="https://github.com/RutgersGRID/grid-knowledge-base/blob/main/images/ProjectListImages/CommunitySupport.jpg" width="200">
-
- - Game tech archiving
- - Game library ???
- - Game Jam Hosting
- - RU Game lab powered by GRID 
- - Game library
- - Esportz
- - Makerspace workshops 
- - Ragnor's Adventure 
- - Virtualization for same archval
- - Paper game maker 
- - CMSCE + Grid Collabs 
- - Low cost VR Hits (google ???)
- - Drones
- - 360 cams
- - Game library dev book 
- - VR room 
- - RU Greasy PPPWRS
+While not all of the projects created by GRID or Emergent Technology staff are in GitHub, many projects are. You can review a list of these projects on the [Projects in GitHub page](Projects-in-GitHub.md).
 

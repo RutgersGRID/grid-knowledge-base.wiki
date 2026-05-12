@@ -1,9 +1,5 @@
 # Rick Anderson
 
-## Director of Virtual Worlds
-
-Rick Anderson serves as Director of Virtual Worlds for Rutgers University, having previously directed the Game Research and Immersive Design program. For the past decade, he has demonstrated his commitment to active learning by sponsoring and mentoring the Information and Informatics (ITI) Capstone project, where students develop and pitch products for their own companies.
-
-Currently, Rick is developing a series of AI-based tools to help instructors create courses. He also oversees the emergent technology team's efforts to implement new technologies that improve student outcomes.
+**Rick Anderson, Director, Emerging Technologies, Rutgers New Brunswick (Technologist)** — Mr. Anderson brings over two decades of experience at the intersection of emerging technologies, maker education, and immersive learning at Rutgers, where he has served as Co-Director of the Rutgers Makerspace and led work on autonomous vehicle platforms using Chameleon Cloud edge computing infrastructure. His recent work includes co-authoring research on LLM-based educational frameworks applying Bloom's taxonomy to generative AI.
 
 [UOES Emergent Technology](Home.md)
